@@ -1,0 +1,2 @@
+# stud-demo
+ first repo
